@@ -1,0 +1,206 @@
+h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+h3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#button-container{
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button {
+    height: 45px;
+    width: 100px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #00e0b5, #00c2ff);
+    color: white;
+    font-weight: bold;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    margin: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #00b38f, #009ddf);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+button:active {
+    background: #007c9a;
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+#card-container{
+    display: flex;
+    justify-content: center;
+}
+
+#card-container {
+    margin-top: 50px;
+    display: flex;
+    
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: start;
+    gap: 20px;
+    padding: 20px;
+    background-color: #f7faff;
+}
+
+
+.status-message {
+    font-size: 16px;
+    text-align: center;
+    margin: 10px 0;
+    font-family: sans-serif;
+}
+
+
+
+/* Anime Card*/
+
+#anime-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    background-color: #f7faff;
+}
+.anime-card {
+    width: 220px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    text-align: center;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.anime-card p {
+    margin: 8px 0;
+    font-size: 14px;
+    color: #333;
+}
+
+.anime-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 10px;
+    object-fit: cover;
+}
+
+
+/* Filtros de Anime*/
+.filters {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin: 20px auto;
+    padding: 10px;
+    background-color: #f3faff;
+    border: 1px solid #cce7ff;
+    border-radius: 10px;
+    width: fit-content;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.filters input[type="text"],
+.filters select {
+    padding: 8px 12px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.filters input[type="text"]:focus,
+.filters select:focus {
+    border-color: #0077cc;
+}
+
+
+/* Bored*/
+
+.activity-card {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px 30px;
+    font-family: 'Segoe UI', sans-serif;
+    text-align: left;
+    width: 300px;
+    color: #333;
+}
+
+.activity-card p {
+    margin: 10px 0;
+    font-size: 15px;
+}
+
+#new-activity-btn {
+    padding: 10px 20px;
+    background-color: #00c2ff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#new-activity-btn:hover {
+    background-color: #00a2d4;
+}
+
+/* Comida colombiana*/
+
+.food-card {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    margin: 10px auto;
+    max-width: 300px;
+    transition: transform 0.2s ease;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.food-card:hover {
+    transform: scale(1.02);
+}
+
+.food-card p {
+    margin: 8px 0;
+    color: #333;
+    line-height: 1.4;
+}
+
+.food-card strong {
+    color: #444;
+}
+
+.food-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 12px;
+    object-fit: cover;
+}
